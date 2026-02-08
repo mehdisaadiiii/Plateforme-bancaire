@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.swo
+
+# Données sensibles (optionnel : décommenter si vous ne voulez pas versionner les données)
+# customers.csv
+# *.csv
+
+# Fichiers temporaires
+*.log
+.Rapp.history
